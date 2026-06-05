@@ -1,0 +1,539 @@
+{
+  "default": {
+    "nombre": "Animal desconocido",
+    "emoji": "🐾",
+    "especie": "Especie no identificada",
+    "habitat": "Variado",
+    "dieta": "Variada",
+    "esperanza_vida": "Variable",
+    "nivel_peligro": "No evaluado",
+    "descripcion": "No se pudo identificar el animal con precisión. Intenta con una foto más cercana, con buena iluminación y enfocada en el animal.",
+    "cuidados": [
+      "Consulta a un veterinario para identificación y cuidados específicos.",
+      "Proporciona agua fresca y alimentación adecuada a la especie.",
+      "Asegura un ambiente seguro y apropiado para el animal."
+    ],
+    "curiosidades": [
+      "Existen más de 8 millones de especies animales en la Tierra.",
+      "Solo el 15% de las especies animales han sido clasificadas por la ciencia.",
+      "Los animales se comunican de formas sorprendentes: colores, sonidos, movimientos y hasta señales eléctricas."
+    ]
+  },
+  "cat": {
+    "nombre": "Gato doméstico",
+    "emoji": "🐈",
+    "especie": "Felis catus",
+    "habitat": "Hogares y áreas urbanas",
+    "dieta": "Carnívoro",
+    "esperanza_vida": "12–18 años",
+    "nivel_peligro": "No en peligro",
+    "descripcion": "El gato doméstico es uno de los animales de compañía más populares del mundo. Conocido por su independencia, agilidad y comportamiento afectuoso selectivo, ha convivido con los humanos por más de 9,500 años.",
+    "cuidados": [
+      "Alimenta con comida balanceada para gatos, húmeda o seca según su preferencia.",
+      "Visita al veterinario al menos una vez al año para revisión y vacunas.",
+      "Proporciona un arenero limpio, cambiando la arena cada 2-3 días.",
+      "Ofrece juguetes y tiempo de juego diario para estimulación mental.",
+      "Cepilla su pelaje regularmente para evitar bolas de pelo.",
+      "Esteriliza o castra si no planeas criar."
+    ],
+    "curiosidades": [
+      "Los gatos duermen entre 13 y 16 horas al día.",
+      "Pueden hacer más de 100 sonidos vocales distintos, mientras que los perros solo hacen 10.",
+      "El ronroneo de un gato vibra entre 25 y 150 Hz, frecuencia que acelera la curación ósea.",
+      "Tienen 32 músculos en cada oreja, lo que les permite rotar 180 grados."
+    ]
+  },
+  "dog": {
+    "nombre": "Perro doméstico",
+    "emoji": "🐕",
+    "especie": "Canis lupus familiaris",
+    "habitat": "Hogares y áreas urbanas",
+    "dieta": "Omnívoro",
+    "esperanza_vida": "10–13 años",
+    "nivel_peligro": "No en peligro",
+    "descripcion": "El perro es el primer animal domesticado por el ser humano, hace más de 15,000 años. Existe en cientos de razas con características muy distintas, desde el Chihuahua hasta el Gran Danés.",
+    "cuidados": [
+      "Alimenta con comida de alta calidad adecuada a su tamaño y edad.",
+      "Ejercicio diario: mínimo 30 minutos a 2 horas según la raza.",
+      "Baño cada 4-6 semanas y cepillado frecuente según el tipo de pelo.",
+      "Visitas veterinarias anuales y desparasitación periódica.",
+      "Entrenamiento básico desde cachorro para socialización.",
+      "Nunca dejes al perro solo más de 8 horas seguidas."
+    ],
+    "curiosidades": [
+      "Los perros tienen un sentido del olfato 10,000 a 100,000 veces más potente que el humano.",
+      "Pueden detectar enfermedades como el cáncer y la diabetes por el olor.",
+      "Cada perro tiene una nariz única, como huella dactilar.",
+      "El Basenji es la única raza de perro que no ladra; en su lugar emite un sonido llamado 'barroo'."
+    ]
+  },
+  "bird": {
+    "nombre": "Ave (pájaro)",
+    "emoji": "🐦",
+    "especie": "Aves (clase)",
+    "habitat": "Bosques, ciudades, campos, costas",
+    "dieta": "Varía según la especie",
+    "esperanza_vida": "2–80 años según especie",
+    "nivel_peligro": "Varía por especie",
+    "descripcion": "Las aves son vertebrados de sangre caliente con plumas, pico y alas. Existen más de 10,000 especies que habitan todos los continentes, incluyendo la Antártida.",
+    "cuidados": [
+      "Proporciona jaula amplia con espacio para volar y posaderos variados.",
+      "Alimenta con semillas, frutas frescas y verduras según la especie.",
+      "Cambia el agua diariamente y limpia la jaula cada semana.",
+      "Permite tiempo fuera de la jaula bajo supervisión para ejercicio.",
+      "Evita corrientes de aire frío y humos de cocina (son muy sensibles).",
+      "La estimulación social es esencial; muchas aves son muy inteligentes."
+    ],
+    "curiosidades": [
+      "Las aves son los dinosaurios modernos: descienden directamente de los terópodos.",
+      "El loro kea de Nueva Zelanda puede resolver puzzles al nivel de un niño de 4 años.",
+      "El albatros puede volar más de 1,000 km en un solo día sin batir las alas.",
+      "El colibrí es el único pájaro que puede volar hacia atrás."
+    ]
+  },
+  "horse": {
+    "nombre": "Caballo",
+    "emoji": "🐴",
+    "especie": "Equus ferus caballus",
+    "habitat": "Praderas, granjas",
+    "dieta": "Herbívoro",
+    "esperanza_vida": "25–30 años",
+    "nivel_peligro": "No en peligro",
+    "descripcion": "El caballo ha sido compañero del ser humano por más de 5,000 años. Es un mamífero de gran tamaño, conocido por su velocidad, resistencia e inteligencia emocional.",
+    "cuidados": [
+      "Acceso continuo a heno de calidad y pasto fresco.",
+      "Agua fresca disponible siempre: beben 30-50 litros por día.",
+      "Herraje y revisión de cascos cada 6-8 semanas.",
+      "Cepillado diario para mantener el pelaje y detectar heridas.",
+      "Ejercicio regular: mínimo 1 hora diaria.",
+      "Atención veterinaria y vacunación anual obligatoria."
+    ],
+    "curiosidades": [
+      "Los caballos pueden dormir de pie gracias a un mecanismo de 'bloqueo' en sus patas.",
+      "Tienen el ojo más grande de todos los mamíferos terrestres.",
+      "Pueden correr a los pocos horas de nacer.",
+      "Se comunican principalmente con las orejas, los ojos y los ollares."
+    ]
+  },
+  "cattle": {
+    "nombre": "Vaca / Toro",
+    "emoji": "🐄",
+    "especie": "Bos taurus",
+    "habitat": "Praderas y granjas",
+    "dieta": "Herbívoro",
+    "esperanza_vida": "18–22 años",
+    "nivel_peligro": "No en peligro",
+    "descripcion": "El ganado bovino es uno de los animales domésticos más importantes para la humanidad. Proveen leche, carne y cuero, y han sido fundamentales en la agricultura por milenios.",
+    "cuidados": [
+      "Pasto fresco o heno como base de la alimentación.",
+      "Acceso a agua limpia en todo momento.",
+      "Espacio suficiente para moverse y pastorear.",
+      "Revisión veterinaria periódica y vacunación.",
+      "Protección del clima extremo con sombra o refugio."
+    ],
+    "curiosidades": [
+      "Las vacas tienen casi 360 grados de visión panorámica.",
+      "Pueden reconocer hasta 100 rostros distintos de otros bovinos.",
+      "Tienen cuatro cámaras estomacales para digerir la hierba.",
+      "Producen en promedio 28 litros de leche por día."
+    ]
+  },
+  "sheep": {
+    "nombre": "Oveja",
+    "emoji": "🐑",
+    "especie": "Ovis aries",
+    "habitat": "Praderas y granjas",
+    "dieta": "Herbívoro",
+    "esperanza_vida": "10–12 años",
+    "nivel_peligro": "No en peligro",
+    "descripcion": "Las ovejas son mamíferos rumiantes domesticados hace más de 10,000 años. Son apreciadas por su lana, leche y carne, y se encuentran en casi todos los continentes.",
+    "cuidados": [
+      "Pasto fresco y heno como alimentación principal.",
+      "Esquila anual para evitar sobrecalentamiento.",
+      "Revisión de pezuñas cada 6-8 semanas.",
+      "Protección contra depredadores con cercos seguros.",
+      "Atención veterinaria para parásitos internos y externos."
+    ],
+    "curiosidades": [
+      "Las ovejas pueden reconocer hasta 50 rostros de otras ovejas durante dos años.",
+      "Tienen una memoria facial excepcional, similar a la humana.",
+      "La lana de una sola oveja puede producir hasta 4.5 kg por año.",
+      "Se automedican buscando plantas con propiedades medicinales."
+    ]
+  },
+  "bear": {
+    "nombre": "Oso",
+    "emoji": "🐻",
+    "especie": "Ursus arctos (oso pardo)",
+    "habitat": "Bosques, montañas, tundra",
+    "dieta": "Omnívoro",
+    "esperanza_vida": "20–25 años",
+    "nivel_peligro": "Vulnerable (algunas especies)",
+    "descripcion": "Los osos son grandes mamíferos omnívoros que habitan en el hemisferio norte y América del Sur. Son animales solitarios, excelentes nadadores y trepadores, y entran en hibernación en invierno.",
+    "cuidados": [
+      "Son animales salvajes: no deben tenerse como mascotas.",
+      "En zoológicos, necesitan espacios amplios con piscina y zonas para trepar.",
+      "Dieta variada: frutas, bayas, peces, insectos y pequeños mamíferos.",
+      "Estimulación mental con juguetes y actividades de enriquecimiento.",
+      "Respeto total de su espacio en la naturaleza: nunca acercarse a osos silvestres."
+    ],
+    "curiosidades": [
+      "Los osos polares pueden detectar focas bajo 1 metro de nieve y a 1.6 km de distancia.",
+      "Durante la hibernación, su ritmo cardíaco baja de 55 a 8 latidos por minuto.",
+      "Los osos pandas comen entre 12 y 38 kg de bambú al día.",
+      "A pesar de su tamaño, pueden correr a 55 km/h en distancias cortas."
+    ]
+  },
+  "elephant": {
+    "nombre": "Elefante",
+    "emoji": "🐘",
+    "especie": "Loxodonta africana / Elephas maximus",
+    "habitat": "Sabanas, selvas y bosques",
+    "dieta": "Herbívoro",
+    "esperanza_vida": "60–70 años",
+    "nivel_peligro": "Vulnerable / En peligro",
+    "descripcion": "Los elefantes son los animales terrestres más grandes del planeta. Son altamente inteligentes, con capacidad de empatía, duelo y uso de herramientas. Viven en grupos familiares liderados por la hembra más anciana.",
+    "cuidados": [
+      "Animal silvestre: solo en reservas naturales o santuarios éticos.",
+      "Necesitan enormes territorios para caminar (hasta 80 km al día).",
+      "Se alimentan hasta 16 horas diarias consumiendo 150 kg de vegetación.",
+      "El contacto social con otros elefantes es esencial para su bienestar.",
+      "Baños de barro para proteger la piel del sol y los parásitos."
+    ],
+    "curiosidades": [
+      "Los elefantes son uno de los pocos animales que reconocen su propio reflejo.",
+      "Lloran, juegan, ríen y expresan duelo ante la muerte de sus congéneres.",
+      "Su trompa tiene más de 100,000 músculos y puede levantar hasta 350 kg.",
+      "Se comunican mediante infrasonidos que viajan hasta 10 km por el suelo."
+    ]
+  },
+  "rabbit": {
+    "nombre": "Conejo",
+    "emoji": "🐇",
+    "especie": "Oryctolagus cuniculus",
+    "habitat": "Praderas, bosques, hogares",
+    "dieta": "Herbívoro",
+    "esperanza_vida": "8–12 años",
+    "nivel_peligro": "No en peligro",
+    "descripcion": "El conejo es un pequeño mamífero herbívoro muy popular como mascota. Son animales sociales, curiosos y muy activos, especialmente al amanecer y atardecer.",
+    "cuidados": [
+      "Heno ilimitado (Timothy) como base de su dieta: 80% de su alimentación.",
+      "Verduras frescas diarias como col rizada, perejil y zanahoria (con moderación).",
+      "Jaula amplia con espacio para correr; mejor aún, área libre en casa.",
+      "Socialización: los conejos sufren de soledad, considera tener dos.",
+      "Nunca bañarlos en agua; se limpian solos.",
+      "Veterinario especializado en exóticos para vacunas y castración."
+    ],
+    "curiosidades": [
+      "Los conejos no son roedores; pertenecen al orden Lagomorpha.",
+      "Pueden saltar hasta 90 cm de altura y correr a 70 km/h.",
+      "Tienen casi 360 grados de visión y pueden ver detrás de ellos sin girar la cabeza.",
+      "Cuando están felices hacen un salto y giro llamado 'binky'."
+    ]
+  },
+  "turtle": {
+    "nombre": "Tortuga",
+    "emoji": "🐢",
+    "especie": "Testudines (orden)",
+    "habitat": "Mares, ríos, desiertos y bosques",
+    "dieta": "Varía según especie (herbívora u omnívora)",
+    "esperanza_vida": "50–150+ años",
+    "nivel_peligro": "Varias en peligro crítico",
+    "descripcion": "Las tortugas son reptiles con caparazón que han existido desde hace 220 millones de años, sobreviviendo a la extinción de los dinosaurios. Son uno de los animales más longevos del planeta.",
+    "cuidados": [
+      "Terrario o acuario según la especie (terrestre o acuática).",
+      "Lámpara UVB obligatoria para sintetizar vitamina D3.",
+      "Temperatura controlada: zona cálida y zona fría diferenciadas.",
+      "Alimentación variada: vegetales, frutas y proteínas según especie.",
+      "Agua limpia siempre disponible, con filtro en especies acuáticas.",
+      "Revisión veterinaria anual con especialista en reptiles."
+    ],
+    "curiosidades": [
+      "La tortuga de Aldabra puede vivir más de 150 años.",
+      "Las tortugas marinas vuelven exactamente a la playa donde nacieron para desovar.",
+      "Su caparazón está formado por más de 60 huesos fusionados.",
+      "Algunas especies pueden respirar a través de la piel durante la hibernación."
+    ]
+  },
+  "parrot": {
+    "nombre": "Loro / Papagayo",
+    "emoji": "🦜",
+    "especie": "Psittaciformes (orden)",
+    "habitat": "Selvas tropicales y subtropicales",
+    "dieta": "Herbívoro (frutas, semillas, nueces)",
+    "esperanza_vida": "20–80 años según especie",
+    "nivel_peligro": "Varias en peligro",
+    "descripcion": "Los loros son aves tropicales conocidas por su plumaje colorido y su capacidad para imitar la voz humana. Son extremadamente inteligentes y sociales, con habilidades cognitivas similares a las de un niño de 5 años.",
+    "cuidados": [
+      "Jaula grande con barras horizontales para trepar.",
+      "Alimentación variada: pellets, frutas, verduras y nueces sin sal.",
+      "Mínimo 4 horas fuera de la jaula para socializar y ejercitarse.",
+      "Estimulación mental diaria: juguetes, puzzles y aprendizaje.",
+      "Nunca alimentar con aguacate, chocolate o cafeína (son tóxicos).",
+      "Compañía constante: los loros solos desarrollan conductas destructivas."
+    ],
+    "curiosidades": [
+      "El loro Africano Gris puede aprender más de 1,000 palabras.",
+      "Algunos loros amazónicos pueden vivir más de 80 años.",
+      "Tienen 4 dedos en cada pata: 2 hacia adelante y 2 hacia atrás (zigodáctilos).",
+      "Pueden reconocer su nombre y responder a él de forma consistente."
+    ]
+  },
+  "hamster": {
+    "nombre": "Hámster",
+    "emoji": "🐹",
+    "especie": "Mesocricetus auratus (dorado)",
+    "habitat": "Desiertos y praderas (origen); hogares",
+    "dieta": "Omnívoro",
+    "esperanza_vida": "2–3 años",
+    "nivel_peligro": "No en peligro",
+    "descripcion": "El hámster es un pequeño roedor originario de Siria, muy popular como mascota por su tamaño compacto y comportamiento activo. Son nocturnos y solitarios por naturaleza.",
+    "cuidados": [
+      "Jaula mínima de 80x50 cm con sustrato profundo para cavar.",
+      "Rueda de ejercicio sólida (sin barrotes) de al menos 25 cm de diámetro.",
+      "Alimentación con mezcla de semillas, frutas y verduras frescas.",
+      "Nunca mantener dos hámsters sirios juntos: son muy territoriales.",
+      "Temperatura entre 18-24°C; evitar corrientes de aire.",
+      "Manejo cuidadoso: necesitan tiempo para acostumbrarse a las manos."
+    ],
+    "curiosidades": [
+      "Los hámsters pueden guardar hasta el 20% de su peso corporal en los carrillos.",
+      "Recorren hasta 9 km por noche en su rueda en estado salvaje.",
+      "Tienen glándulas odoríferas en los flancos que usan para marcar territorio.",
+      "Son daltónicos: ven el mundo principalmente en tonos amarillos y verdes."
+    ]
+  },
+  "snake": {
+    "nombre": "Serpiente",
+    "emoji": "🐍",
+    "especie": "Serpentes (suborden)",
+    "habitat": "Bosques, desiertos, praderas, mares",
+    "dieta": "Carnívoro",
+    "esperanza_vida": "10–30 años según especie",
+    "nivel_peligro": "Varía por especie",
+    "descripcion": "Las serpientes son reptiles sin patas que existen desde hace 150 millones de años. Hay unas 3,700 especies, de las cuales solo el 15% son venenosas. Son depredadores muy eficientes.",
+    "cuidados": [
+      "Terrario seguro con tapa con cierre: son escapistas expertas.",
+      "Temperatura diferenciada: zona cálida (30°C) y zona fría (24°C).",
+      "Humedad adecuada según la especie (30-80%).",
+      "Alimentación con presas de tamaño adecuado (ratones, ratas).",
+      "Agua limpia siempre disponible para beber y bañarse.",
+      "Nunca manipular 48h después de comer para evitar regurgitación."
+    ],
+    "curiosidades": [
+      "Las serpientes 'huelen' con la lengua detectando partículas en el aire.",
+      "Pueden abrir la mandíbula hasta 150 grados para tragar presas enteras.",
+      "La pitón reticulada puede crecer hasta 7 metros, siendo la serpiente más larga del mundo.",
+      "Algunas especies pueden detectar el calor corporal de sus presas en la oscuridad total."
+    ]
+  },
+  "fish": {
+    "nombre": "Pez",
+    "emoji": "🐟",
+    "especie": "Actinopterygii (clase)",
+    "habitat": "Océanos, ríos y lagos",
+    "dieta": "Varía (carnívoro, herbívoro, omnívoro)",
+    "esperanza_vida": "1–100+ años según especie",
+    "nivel_peligro": "Muchas especies en peligro",
+    "descripcion": "Los peces son vertebrados acuáticos que representan más de la mitad de todas las especies de vertebrados del planeta. Habitan desde los abismos oceánicos hasta los ríos de montaña.",
+    "cuidados": [
+      "Acuario del tamaño adecuado: mínimo 40L para peces pequeños.",
+      "Filtro de agua y calentador según la especie (tropical o de agua fría).",
+      "Ciclar el acuario antes de introducir peces (proceso de 4-6 semanas).",
+      "Alimentar en pequeñas porciones 1-2 veces al día.",
+      "Cambios parciales de agua (25%) cada semana.",
+      "Verificar parámetros: pH, amoniaco, nitritos y nitratos regularmente."
+    ],
+    "curiosidades": [
+      "El pez payaso es hermafrodita secuencial: todos nacen machos y el dominante se vuelve hembra.",
+      "Los caballitos de mar son los únicos animales donde el macho queda embarazado.",
+      "El pez luna puede pesar hasta 2,300 kg, siendo el pez óseo más pesado del mundo.",
+      "Hay peces que viven en el fondo del océano a más de 8,000 metros de profundidad."
+    ]
+  },
+  "fox": {
+    "nombre": "Zorro",
+    "emoji": "🦊",
+    "especie": "Vulpes vulpes (zorro rojo)",
+    "habitat": "Bosques, praderas, montañas, ciudades",
+    "dieta": "Omnívoro",
+    "esperanza_vida": "2–5 años en silvestres; 14 en cautividad",
+    "nivel_peligro": "No en peligro",
+    "descripcion": "El zorro rojo es el cánido más distribuido del mundo, presente en todos los continentes excepto la Antártida. Es conocido por su inteligencia, adaptabilidad y comportamiento curioso.",
+    "cuidados": [
+      "Animal silvestre: no apto como mascota convencional.",
+      "En rehabilitación, dieta de carne, frutas, verduras e insectos.",
+      "Espacio amplio con zonas para cavar y explorar.",
+      "Estimulación mental constante: son extremadamente inteligentes.",
+      "Respetar su naturaleza salvaje y no humanizarlo."
+    ],
+    "curiosidades": [
+      "Los zorros usan el campo magnético de la Tierra para calcular distancias al cazar.",
+      "Pueden hacer más de 40 sonidos vocales diferentes.",
+      "Sus pupilas verticales les permiten ver perfectamente de noche.",
+      "Son los únicos cánidos capaces de retraer sus garras, como los gatos."
+    ]
+  },
+  "dolphin": {
+    "nombre": "Delfín",
+    "emoji": "🐬",
+    "especie": "Delphinus delphis (delfín común)",
+    "habitat": "Océanos templados y tropicales",
+    "dieta": "Carnívoro (peces y calamares)",
+    "esperanza_vida": "20–50 años",
+    "nivel_peligro": "Varía por especie",
+    "descripcion": "Los delfines son mamíferos marinos altamente inteligentes y sociales. Viven en grupos llamados manadas y se comunican mediante un sofisticado sistema de silbidos y clics.",
+    "cuidados": [
+      "Animal silvestre: su lugar es el océano, no los acuarios.",
+      "En rehabilitación, dieta de pescado fresco de alta calidad.",
+      "Necesitan compañía de otros delfines para bienestar psicológico.",
+      "Estimulación cognitiva constante: resuelven problemas complejos.",
+      "Apoyar organizaciones de conservación marina."
+    ],
+    "curiosidades": [
+      "Los delfines tienen nombres individuales: silbidos únicos que usan para llamarse entre sí.",
+      "Duermen con un hemisferio cerebral a la vez para no ahogarse.",
+      "Pueden nadar a 55 km/h y saltar hasta 6 metros fuera del agua.",
+      "Son uno de los pocos animales que se reconocen en el espejo."
+    ]
+  },
+  "penguin": {
+    "nombre": "Pingüino",
+    "emoji": "🐧",
+    "especie": "Spheniscidae (familia)",
+    "habitat": "Antártida, costas sudamericanas, Sudáfrica",
+    "dieta": "Carnívoro (peces, calamares, krill)",
+    "esperanza_vida": "15–20 años",
+    "nivel_peligro": "Varias especies en peligro",
+    "descripcion": "Los pingüinos son aves marinas que no vuelan, perfectamente adaptadas a la vida en el agua. Sus alas evolucionaron en aletas para nadar con gran velocidad y agilidad bajo el agua.",
+    "cuidados": [
+      "Solo aptos para zoológicos y acuarios especializados.",
+      "Necesitan agua fría y limpia para nadar.",
+      "Dieta de pescado fresco vivo o congelado.",
+      "Compañía de su especie: son extremadamente sociales.",
+      "Temperatura controlada según la especie."
+    ],
+    "curiosidades": [
+      "El pingüino emperador puede sumergirse hasta 550 metros de profundidad.",
+      "Los pingüinos macho incuban el huevo sobre sus patas durante 2 meses sin comer.",
+      "Se comunican con sus parejas mediante vocalizaciones únicas que se reconocen entre miles.",
+      "Pueden beber agua de mar gracias a una glándula supraorbital que filtra la sal."
+    ]
+  },
+  "frog": {
+    "nombre": "Rana",
+    "emoji": "🐸",
+    "especie": "Anura (orden)",
+    "habitat": "Zonas húmedas, estanques, selvas",
+    "dieta": "Carnívoro (insectos y pequeños invertebrados)",
+    "esperanza_vida": "5–15 años según especie",
+    "nivel_peligro": "Muchas especies en peligro crítico",
+    "descripcion": "Las ranas son anfibios que viven tanto en el agua como en tierra. Son indicadores clave de la salud del ecosistema y han sobrevivido en la Tierra por más de 250 millones de años.",
+    "cuidados": [
+      "Terrario húmedo con zonas acuáticas y terrestres.",
+      "Humedad del 60-80% y temperatura entre 18-26°C.",
+      "Alimentación con insectos vivos: grillos, moscas, gusanos.",
+      "Agua sin cloro para el área acuática.",
+      "Nunca usar productos químicos cerca del terrario.",
+      "No manipular con manos con crema o jabón: absorben todo por la piel."
+    ],
+    "curiosidades": [
+      "La rana de dardo venenosa lleva suficiente toxina para matar a 10 personas.",
+      "Algunas ranas pueden sobrevivir congeladas: sus órganos se detienen y reinician al descongelarse.",
+      "Absorben agua y oxígeno directamente a través de su piel.",
+      "Hay ranas que glidan entre árboles usando membranas entre sus dedos."
+    ]
+  },
+  "wolf": {
+    "nombre": "Lobo",
+    "emoji": "🐺",
+    "especie": "Canis lupus",
+    "habitat": "Bosques, tundra, montañas y praderas",
+    "dieta": "Carnívoro",
+    "esperanza_vida": "6–8 años en silvestres; 16 en cautividad",
+    "nivel_peligro": "Vulnerable en muchas regiones",
+    "descripcion": "El lobo es el ancestro directo del perro doméstico y el mayor cánido salvaje. Vive en manadas con jerarquías sociales complejas y es crucial para el equilibrio de los ecosistemas.",
+    "cuidados": [
+      "Animal silvestre: no apto como mascota.",
+      "En reservas, necesitan territorios de cientos de kilómetros cuadrados.",
+      "Dieta de presas enteras: venados, alces, conejos.",
+      "La manada es esencial para su bienestar psicológico.",
+      "Apoyar programas de reintroducción y conservación."
+    ],
+    "curiosidades": [
+      "Los lobos pueden correr hasta 60 km/h y recorrer 80 km en un solo día.",
+      "Un aullido de lobo puede escucharse hasta a 16 km de distancia.",
+      "La reintroducción de lobos en Yellowstone cambió el curso de los ríos al transformar el comportamiento de los ciervos.",
+      "Cada lobo tiene un aullido único que sus compañeros reconocen."
+    ]
+  },
+  "lion": {
+    "nombre": "León",
+    "emoji": "🦁",
+    "especie": "Panthera leo",
+    "habitat": "Sabanas y praderas africanas",
+    "dieta": "Carnívoro",
+    "esperanza_vida": "10–14 años en silvestres; 20 en cautividad",
+    "nivel_peligro": "Vulnerable",
+    "descripcion": "El león es el único felino que vive en grupos sociales llamados manadas. Es el segundo felino más grande del mundo y uno de los predadores más icónicos de África.",
+    "cuidados": [
+      "Animal silvestre: solo en reservas naturales o santuarios éticos.",
+      "Requiere enormes territorios de hasta 260 km².",
+      "Dieta de grandes ungulados: cebras, ñus, búfalos.",
+      "La vida en manada es esencial para su comportamiento natural.",
+      "Apoyar organizaciones de conservación de grandes felinos."
+    ],
+    "curiosidades": [
+      "El rugido de un león puede escucharse a 8 km de distancia.",
+      "Son los únicos felinos con dimorfismo sexual marcado: solo los machos tienen melena.",
+      "Las leonas realizan el 90% de las cacerías de la manada.",
+      "Pueden dormir hasta 20 horas al día para conservar energía."
+    ]
+  },
+  "panda": {
+    "nombre": "Panda gigante",
+    "emoji": "🐼",
+    "especie": "Ailuropoda melanoleuca",
+    "habitat": "Bosques de bambú de montaña en China",
+    "dieta": "Herbívoro (99% bambú)",
+    "esperanza_vida": "15–20 años en silvestres; 30 en cautividad",
+    "nivel_peligro": "Vulnerable",
+    "descripcion": "El panda gigante es uno de los animales más reconocidos del mundo y símbolo del movimiento de conservación. A pesar de ser oso, su dieta es casi exclusivamente bambú.",
+    "cuidados": [
+      "Solo en centros de conservación especializados en China.",
+      "Necesitan grandes cantidades de bambú fresco: 12-38 kg al día.",
+      "Territorio boscoso extenso para forrajear.",
+      "Reproducción muy complicada: ciclos fértiles de solo 2-3 días al año.",
+      "Programas de cría en cautividad son esenciales para su supervivencia."
+    ],
+    "curiosidades": [
+      "El panda tiene un 'sexto dedo' modificado que actúa como pulgar para sostener el bambú.",
+      "A pesar de ser herbívoro, su sistema digestivo es de carnívoro: absorbe poco del bambú.",
+      "Las crías nacen ciegas, sin pelo y pesan solo 100 gramos.",
+      "Pasan hasta 16 horas al día comiendo bambú."
+    ]
+  },
+  "tiger": {
+    "nombre": "Tigre",
+    "emoji": "🐯",
+    "especie": "Panthera tigris",
+    "habitat": "Selvas y bosques de Asia",
+    "dieta": "Carnívoro",
+    "esperanza_vida": "10–15 años en silvestres; 20 en cautividad",
+    "nivel_peligro": "En peligro",
+    "descripcion": "El tigre es el felino más grande del mundo. Sus rayas son tan únicas como las huellas dactilares humanas. Es un cazador solitario y experto nadador.",
+    "cuidados": [
+      "Animal silvestre: solo en reservas naturales o santuarios éticos.",
+      "Requiere territorios de hasta 100 km².",
+      "Dieta de grandes presas: ciervos, jabalíes, búfalos.",
+      "Apoyar organizaciones como WWF para su conservación.",
+      "Queda menos de 4,000 tigres en estado salvaje."
+    ],
+    "curiosidades": [
+      "Las rayas del tigre son de piel, no solo de pelo: si se rasura, siguen visibles.",
+      "Pueden saltar hasta 5 metros en vertical y 10 metros en horizontal.",
+      "Son excelentes nadadores y les encanta el agua, a diferencia de otros felinos.",
+      "El rugido de un tigre puede paralizar de miedo a sus presas momentáneamente."
+    ]
+  }
+}
